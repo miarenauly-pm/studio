@@ -25,7 +25,7 @@ export default function WelcomePage() {
             🏡
           </span>
           <h1 className="mt-5 font-headline text-4xl font-bold text-foreground">
-            ForgeAhead
+            TerraForge
           </h1>
           <p className="mx-auto mt-4 max-w-xs text-base leading-relaxed text-muted-foreground">
             Group together to buy properties that were previously out of reach
@@ -75,7 +75,7 @@ export default function WelcomePage() {
               <AccordionTrigger className="py-3 text-sm font-semibold text-foreground hover:no-underline [&[data-state=open]>svg]:text-accent">
                 <div className="flex items-center gap-2">
                   <span className="text-lg">❓</span>
-                  <span>Why join ForgeAhead?</span>
+                  <span>Why join TerraForge?</span>
                 </div>
               </AccordionTrigger>
               <AccordionContent className="pb-3 text-left">
@@ -119,7 +119,7 @@ export default function WelcomePage() {
               Get Started
             </Button>
           </Link>
-          <Link href="/properties" className="w-full">
+          <Link href="/signin" className="w-full">
             <Button
               size="lg"
               variant="secondary"

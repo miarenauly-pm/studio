@@ -1,0 +1,301 @@
+
+> nextn@0.1.0 dev
+> next dev --turbopack -p 9002
+
+   ▲ Next.js 15.3.3 (Turbopack)
+   - Local:        http://localhost:9002
+   - Network:      http://192.168.1.11:9002
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 821ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1756ms
+ GET / 200 in 2082ms
+ ⚠ Cross origin request detected from 192.168.1.11 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 710ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 1272ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 2.1s
+ GET /register 200 in 2499ms
+ ○ Compiling /properties ...
+ ✓ Compiled /properties in 886ms
+ GET /properties 200 in 1051ms
+ GET / 200 in 881ms
+ GET /favicon.ico?favicon.56766c03.ico 200 in 576ms
+ GET / 200 in 81ms
+ ✓ Compiled in 636ms
+ ✓ Compiled / in 24ms
+ GET / 200 in 312ms
+ ✓ Compiled in 175ms
+ ✓ Compiled / in 113ms
+ GET / 200 in 1127ms
+ GET / 200 in 103ms
+ GET / 200 in 146ms
+ GET / 200 in 184ms
+ ✓ Compiled /register in 16ms
+ GET /register 200 in 52ms
+ GET / 200 in 74ms
+ GET /register 200 in 57ms
+ GET / 200 in 60ms
+ ✓ Compiled /properties in 17ms
+ GET /properties 200 in 76ms
+ GET / 200 in 76ms
+ GET /register 200 in 63ms
+ ✓ Compiled in 535ms
+ GET /register 200 in 818ms
+ GET /register 200 in 33ms
+ GET /register 200 in 50ms
+ ✓ Compiled in 98ms
+ ✓ Compiled / in 29ms
+ GET / 200 in 234ms
+ ○ Compiling /signin ...
+ ✓ Compiled /signin in 1608ms
+ GET /signin 200 in 1666ms
+ GET /signin 200 in 42ms
+Image with src "https://images.unsplash.com/photo-1630404515111-2fc17457daa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjB0b3duaG91c2V8ZW58MHx8fHwxNzU5MDQzODM1fDA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "layout". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+Image with src "https://images.unsplash.com/photo-1630404515111-2fc17457daa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjB0b3duaG91c2V8ZW58MHx8fHwxNzU5MDQzODM1fDA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "objectFit". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+Image with src "https://images.unsplash.com/photo-1512541018786-6dd34b40f32b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdWJ1cmJhbiUyMHJlc2lkZW5jZXxlbnwwfHx8fDE3NTkwNDM4MzV8MA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "layout". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+Image with src "https://images.unsplash.com/photo-1512541018786-6dd34b40f32b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdWJ1cmJhbiUyMHJlc2lkZW5jZXxlbnwwfHx8fDE3NTkwNDM4MzV8MA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "objectFit". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+Image with src "https://images.unsplash.com/photo-1614582682702-a85fb3949c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1cmJhbiUyMGdhcmRlbnxlbnwwfHx8fDE3NTg5NzA5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "layout". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+Image with src "https://images.unsplash.com/photo-1614582682702-a85fb3949c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1cmJhbiUyMGdhcmRlbnxlbnwwfHx8fDE3NTg5NzA5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080" has legacy prop "objectFit". Did you forget to run the codemod?
+Read more: https://nextjs.org/docs/messages/next-image-upgrade-to-13
+ GET /properties 200 in 295ms
+ GET / 200 in 82ms
+ GET /signin 200 in 79ms
+ GET /properties 200 in 138ms
+ GET /properties 200 in 148ms
+ GET /properties 200 in 102ms
+ GET /properties 200 in 130ms
+ ✓ Compiled in 939ms
+ ○ Compiling /properties/[id] ...
+ ✓ Compiled /properties/[id] in 768ms
+Error: Route "/properties/[id]" used `params.id`. `params` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at PropertyDetailsPage (src/app/properties/[id]/page.tsx:33:42)
+  31 |   params: { id: string };
+  32 | }) {
+> 33 |   const property = getPropertyById(params.id);
+     |                                          ^
+  34 |
+  35 |   if (!property) {
+  36 |     notFound();
+ GET /properties/1 200 in 1389ms
+ GET /properties 200 in 97ms
+ GET /properties 200 in 239ms
+ ○ Compiling /groups/[id] ...
+ GET /properties 200 in 56ms
+ ✓ Compiled /groups/[id] in 819ms
+Error: Route "/groups/[id]" used `params.id`. `params` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at GroupProgressPage (src/app/groups/[id]/page.tsx:16:38)
+  14 |
+  15 | export default function GroupProgressPage({ params }: { params: { id: string } }) {
+> 16 |     const group = getGroupById(params.id);
+     |                                      ^
+  17 |     if (!group) notFound();
+  18 |
+  19 |     const property = getPropertyById(group.propertyId);
+ GET /groups/1 200 in 1220ms
+Error: Route "/groups/[id]" used `params.id`. `params` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at GroupProgressPage (src/app/groups/[id]/page.tsx:16:38)
+  14 |
+  15 | export default function GroupProgressPage({ params }: { params: { id: string } }) {
+> 16 |     const group = getGroupById(params.id);
+     |                                      ^
+  17 |     if (!group) notFound();
+  18 |
+  19 |     const property = getPropertyById(group.propertyId);
+ GET /groups/1 200 in 63ms
+ GET / 200 in 162ms
+ ✓ Compiled /signin in 92ms
+ GET /signin 200 in 269ms
+ GET / 200 in 74ms
+ GET /register 200 in 83ms
+ ✓ Compiled /register in 51ms
+ GET /register 200 in 664ms
+ ✓ Compiled /register in 24ms
+ GET /register 200 in 460ms
+ ✓ Compiled in 87ms
+ GET / 200 in 89ms
+ GET /register 200 in 940ms
+ ✓ Compiled in 224ms
+ ✓ Compiled in 114ms
+ ✓ Compiled in 59ms
+ ✓ Compiled in 302ms
+ ○ Compiling /verify ...
+ GET / 200 in 153ms
+ GET /register 200 in 577ms
+ ✓ Compiled /verify in 2.2s
+ GET /verify 200 in 2884ms
+Error saving registration data: Error [FirebaseError]: Firebase: Error (auth/invalid-api-key).
+    at getFirebase (src/lib/firebase.ts:20:28)
+    at saveRegistrationData (src/app/actions.ts:35:29)
+  18 |     });
+  19 |   }
+> 20 |   if (!auth) auth = getAuth(app);
+     |                            ^
+  21 |   if (!db) db = getFirestore(app);
+  22 |   return { app, auth, db } as { app: FirebaseApp; auth: Auth; db: Firestore };
+  23 | } {
+  code: 'auth/invalid-api-key',
+  customData: [Object]
+}
+ POST /register 200 in 371ms
+ ✓ Compiled in 712ms
+ ✓ Compiled /register in 123ms
+ GET /register 200 in 620ms
+ ✓ Compiled in 259ms
+ ✓ Compiled in 122ms
+ ✓ Compiled in 52ms
+Firebase environment variables not set
+ POST /register 200 in 618ms
+   Reload env: .env.local
+ GET /register 200 in 957ms
+   Reload env: .env.local
+ ✓ Compiled in 1963ms
+ ✓ Compiled /register in 14ms
+(node:38303) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 SIGTERM listeners added to [process]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38303) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 SIGINT listeners added to [process]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+ GET /register 200 in 2431ms
+ GET /register 200 in 51ms
+ GET /register 200 in 26ms
+ GET /register 200 in 24ms
+ GET / 200 in 1171ms
+ GET /register 200 in 154ms
+[2025-09-28T10:04:01.652Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748101 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:01.695Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748102 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:02.825Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748103 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:04.986Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748104 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:06.961Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748105 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:10.632Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748106 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:14.401Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748107 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:21.267Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748108 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:31.433Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748109 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:04:49.097Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810a error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:05:17.881Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810b error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:05:40.497Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810c error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:06:19.096Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810d error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:07:03.709Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810e error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:08:21.129Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774810f error. Code: 5 Message: 5 NOT_FOUND: 
+ POST /register 200 in 316335ms
+ GET /register 200 in 515ms
+[2025-09-28T10:09:48.257Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748110 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:10:18.491Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748111 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:11:46.587Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748112 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:12:54.845Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748113 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:13:30.243Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748114 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:14:01.536Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748115 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:15:24.768Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748116 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:16:36.571Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748117 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:17:34.447Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748118 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:18:15.348Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748119 error. Code: 5 Message: 5 NOT_FOUND: 
+ POST /register 200 in 279622ms
+ POST /register 200 in 561906ms
+[2025-09-28T10:22:52.932Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811a error. Code: 14 Message: 14 UNAVAILABLE: read ECONNRESET
+ ✓ Compiled in 2.8s
+[2025-09-28T10:24:05.793Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811b error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:24:44.215Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811c error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:25:46.120Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811d error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:26:59.783Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811e error. Code: 5 Message: 5 NOT_FOUND: 
+ ✓ Compiled /register in 418ms
+Starting saveRegistrationData with data: {
+  fullName: 'Mia Renauly',
+  email: 'miarenauly@gmail.com',
+  propertyPreference: 'Buy',
+  budget: '1000000000',
+  preferredLocation: 'Jakarta Selatan',
+  moveInTimeline: '1-2 years',
+  unitSize: '80'
+}
+Firebase config check passed, initializing Firebase...
+Firebase initialized, creating collection reference...
+[2025-09-28T10:27:37.668Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c53 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:37.743Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c54 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:38.911Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c55 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:40.140Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c56 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:43.281Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c57 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:44.999Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c58 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:48.029Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c59 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:27:54.588Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5a error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:28:00.410Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5b error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:28:09.269Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774811f error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:28:22.635Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5c error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:28:42.075Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5d error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:29:33.116Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748120 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:29:36.783Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5e error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:30:25.265Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748121 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:30:43.870Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c5f error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:31:38.255Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c60 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:31:54.470Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748122 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:32:44.970Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c61 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:33:11.312Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748123 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:33:37.785Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c62 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:34:21.371Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748124 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:34:40.805Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c63 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:35:37.461Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748125 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:35:39.034Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c64 error. Code: 5 Message: 5 NOT_FOUND: 
+ POST /register 200 in 520582ms
+ GET /register 200 in 575ms
+Starting saveRegistrationData with data: {
+  fullName: 'Mia Renauly',
+  email: 'miarenauly@gmail.com',
+  propertyPreference: 'Buy',
+  budget: '1000000000',
+  preferredLocation: 'Jakarta Selatan',
+  moveInTimeline: '1-2 years',
+  unitSize: '80'
+}
+Firebase config check passed, initializing Firebase...
+Firebase initialized, creating collection reference...
+[2025-09-28T10:36:53.646Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748126 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:36:59.031Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c65 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:37:44.798Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748127 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:38:24.573Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c66 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:38:48.396Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748128 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:39:10.597Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c67 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:39:45.204Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748129 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:40:34.739Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c68 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:41:06.309Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812a error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:41:15.872Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c69 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:41:50.204Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6a error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:42:33.539Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812b error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:43:17.042Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6b error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:43:50.595Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812c error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:43:58.290Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6c error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:44:36.077Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812d error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:45:23.533Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6d error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:46:03.816Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812e error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:46:24.387Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6e error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:46:55.149Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c6f error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:46:55.281Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x2774812f error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:47:47.122Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c70 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:47:49.750Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748130 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:48:36.832Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748131 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:49:12.528Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c71 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:49:14.876Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748132 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:49:57.643Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748133 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:50:42.276Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c72 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:51:01.566Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748134 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:51:14.605Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c73 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:51:46.663Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748135 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:52:09.948Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c74 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:52:43.964Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748136 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:53:32.526Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c75 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:53:33.065Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748137 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:54:19.727Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c76 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:54:23.707Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748138 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:55:27.655Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c77 error. Code: 5 Message: 5 NOT_FOUND: 
+[2025-09-28T10:55:33.420Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x27748139 error. Code: 5 Message: 5 NOT_FOUND: 
+ POST /register 200 in 1150316ms
+[2025-09-28T10:56:25.426Z]  @firebase/firestore: Firestore (11.9.0): GrpcConnection RPC 'Write' stream 0x24f60c78 error. Code: 5 Message: 5 NOT_FOUND: 

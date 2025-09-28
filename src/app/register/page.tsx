@@ -36,13 +36,16 @@ import {
 } from "@/components/ui/select";
 import { PhoneFrame } from "@/components/app/phone-frame";
 import { PageHeader } from "@/components/app/page-header";
-import { getSuggestions } from "@/app/actions";
+import { getSuggestions, saveRegistrationData } from "@/app/actions";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 const formSchema = z.object({
   fullName: z.string().min(2, {
     message: "Full name must be at least 2 characters.",
+  }),
+  email: z.string().email({
+    message: "Please enter a valid email address.",
   }),
   propertyPreference: z.enum(["Buy", "Long Lease"]),
   budget: z.string().min(1, "Budget is required."),
@@ -65,11 +68,14 @@ type Suggestion = {
 export default function RegistrationPage() {
   const [isLoading, setIsLoading] = useState(false);
   const [suggestions, setSuggestions] = useState<Suggestion[]>([]);
+  const [registrationSaved, setRegistrationSaved] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
       fullName: "",
+      email: "",
       propertyPreference: "Buy",
       budget: "500000000",
       preferredLocation: "Jakarta Selatan",
@@ -81,7 +87,22 @@ export default function RegistrationPage() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsLoading(true);
     setSuggestions([]);
+    setRegistrationSaved(false);
+    setError(null);
+    
     try {
+      // First save the registration data
+      const saveResult = await saveRegistrationData(values);
+      if (saveResult.success) {
+        setRegistrationSaved(true);
+        console.log("Registration saved with ID:", saveResult.id);
+      } else {
+        console.error("Failed to save registration:", saveResult.error);
+        setError(saveResult.error || "Failed to save registration");
+        return;
+      }
+
+      // Then get suggestions
       const result = await getSuggestions({
         budget: values.budget,
         preferredLocation: values.preferredLocation,
@@ -91,7 +112,8 @@ export default function RegistrationPage() {
         setSuggestions(result.suggestedMembers);
       }
     } catch (error) {
-      console.error("Failed to get suggestions:", error);
+      console.error("Failed to process registration:", error);
+      setError("An unexpected error occurred. Please try again.");
     } finally {
       setIsLoading(false);
     }
@@ -111,6 +133,23 @@ export default function RegistrationPage() {
                   <FormLabel>Full Name</FormLabel>
                   <FormControl>
                     <Input placeholder="Enter your full name" {...field} />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+            <FormField
+              control={form.control}
+              name="email"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Email</FormLabel>
+                  <FormControl>
+                    <Input 
+                      type="email" 
+                      placeholder="Enter your email address" 
+                      {...field} 
+                    />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -214,9 +253,19 @@ export default function RegistrationPage() {
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" />
               ) : null}
               {isLoading
-                ? "Finding Members..."
+                ? "Saving & Finding Members..."
                 : "Create Account & Find Members"}
             </Button>
+            {registrationSaved && (
+              <p className="text-sm text-green-600 text-center mt-2">
+                ✓ Registration saved successfully!
+              </p>
+            )}
+            {error && (
+              <p className="text-sm text-red-600 text-center mt-2">
+                ✗ {error}
+              </p>
+            )}
           </form>
         </Form>
         {suggestions.length > 0 && (

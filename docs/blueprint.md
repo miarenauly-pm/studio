@@ -1,4 +1,4 @@
-# **App Name**: ForgeAhead
+# **App Name**: TerraForge
 
 ## Core Features:
 

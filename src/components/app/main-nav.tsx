@@ -26,7 +26,7 @@ export function MainNav() {
   return (
     <nav className="hidden lg:flex flex-col w-64 h-screen bg-card border-r p-4">
       <h2 className="text-xl font-headline font-bold mb-4 text-primary">
-        ForgeAhead
+        TerraForge
       </h2>
       <ScrollArea className="flex-1">
         <div className="flex flex-col space-y-2 pr-4">

@@ -4,7 +4,7 @@ import { MainNav } from "@/components/app/main-nav";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "ForgeAhead",
+  title: "TerraForge",
   description:
     "Group together to buy properties that were previously out of reach",
 };
