@@ -32,7 +32,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased">
+      <body className="font-body antialiased" suppressHydrationWarning>
         <div className="flex min-h-screen w-full bg-background">
           <MainNav />
           <main className="flex flex-1 items-center justify-center p-4 lg:p-8">
