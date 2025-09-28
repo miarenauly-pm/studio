@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "property-1",
+      "description": "Modern Townhouse Exterior",
+      "imageUrl": "https://images.unsplash.com/photo-1630404515111-2fc17457daa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjB0b3duaG91c2V8ZW58MHx8fHwxNzU5MDQzODM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern townhouse"
+    },
+    {
+      "id": "property-2",
+      "description": "Suburban residential complex",
+      "imageUrl": "https://images.unsplash.com/photo-1512541018786-6dd34b40f32b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdWJ1cmJhbiUyMHJlc2lkZW5jZXxlbnwwfHx8fDE3NTkwNDM4MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban residence"
+    },
+    {
+      "id": "property-3",
+      "description": "Apartment building with green balconies",
+      "imageUrl": "https://images.unsplash.com/photo-1614582682702-a85fb3949c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1cmJhbiUyMGdhcmRlbnxlbnwwfHx8fDE3NTg5NzA5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban garden"
+    },
+    {
+      "id": "property-4",
+      "description": "Another property image",
+      "imageUrl": "https://images.unsplash.com/photo-1555238920-7a6bea18473b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBidWlsZGluZ3xlbnwwfHx8fDE3NTkwMjY5MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern building"
+    }
+  ]
 }
